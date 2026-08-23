@@ -4,13 +4,12 @@
 
 ### Interactive election models, historical replay systems, and geographic data visualization
 
-[Presidential Atlas](https://electaris.github.io/3D/election-atlas) · [France Atlas](https://electaris.github.io/3D/france-atlas) · [Sandbox 2.0 Demo](https://electaris.github.io/election-sandbox-demo/) · [Canada Atlas](https://electaris.github.io/3D/canada-atlas)
-
+[Presidential Atlas](https://electaris.github.io/election-atlas/election-atlas) · [France Atlas](https://electaris.github.io/election-atlas/france-atlas) · [Canada Atlas](https://electaris.github.io/election-atlas/canada-atlas) · [Sandbox 2.0 Demo](https://electaris.github.io/election-sandbox-demo/)
 
 </div>
 
-<a href="https://electaris.github.io/3D/election-atlas">
-  <img alt="Presidential Atlas election-night replay" src="https://raw.githubusercontent.com/Electaris/3D/main/docs/images/us-election-night-2020.png" width="100%" />
+<a href="https://electaris.github.io/election-atlas/election-atlas">
+  <img alt="Presidential Atlas election-night replay" src="https://raw.githubusercontent.com/Electaris/election-atlas/main/docs/images/us-election-night-2020.png" width="100%" />
 </a>
 
 ## What I build
@@ -23,7 +22,7 @@ The goal is not merely to recolor a map. It is to make the path from local retur
 
 | Project | What it does |
 | --- | --- |
-| [Presidential Atlas](https://github.com/Electaris/3D) | Interactive 3D election maps and reconstructed election-night experiences for the United States, France, and Canada. |
+| [Presidential Atlas](https://github.com/Electaris/election-atlas) | Interactive 3D election maps and reconstructed election-night experiences for the United States, France, and Canada. |
 | [Sandbox 2.0](https://github.com/Electaris/election-sandbox-2) | A precinct-level laboratory for building election counterfactuals and watching those scenarios count through detailed local returns. |
 | [Sandbox 2.0 Public Demo](https://github.com/Electaris/election-sandbox-demo) | A lightweight national preview built from the certified 2024 baseline. |
 
