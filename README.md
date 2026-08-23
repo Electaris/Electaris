@@ -4,7 +4,7 @@
 
 ### Interactive election models, historical replay systems, and geographic data visualization
 
-[Presidential Atlas](https://electaris.github.io/3D/election-atlas) · [France Atlas](https://electaris.github.io/3D/france-atlas) · [Sandbox 2.0 Demo](https://electaris.github.io/election-sandbox-demo/) · [Canada](https://electaris.github.io/3D/canada-atlas)
+[Presidential Atlas](https://electaris.github.io/3D/election-atlas) · [France Atlas](https://electaris.github.io/3D/france-atlas) · [Sandbox 2.0 Demo](https://electaris.github.io/election-sandbox-demo/) · [Canada Atlas](https://electaris.github.io/3D/canada-atlas)
 
 
 </div>
